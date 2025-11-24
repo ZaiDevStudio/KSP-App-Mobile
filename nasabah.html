@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Nasabah</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i></a>
+        <h2>Data Nasabah</h2>
+    </header>
+
+    <div class="search-box">
+        <input type="text" id="search-nasabah" onkeyup="renderNasabah()" placeholder="Cari nama nasabah...">
+    </div>
+
+    <div id="list-nasabah" style="padding: 20px;">
+        </div>
+
+    <div style="padding:0 20px 20px;">
+        <button class="btn btn-danger" onclick="hapusData('nasabah')">Hapus Semua Data</button>
+    </div>
+
+    <div class="bottom-nav">
+        <a href="index.html" class="nav-item"><i class="fas fa-home"></i>Home</a>
+        <a href="nasabah.html" class="nav-item active"><i class="fas fa-users"></i>Nasabah</a>
+        <a href="pinjaman.html" class="nav-item"><i class="fas fa-file-invoice"></i>Pinjaman</a>
+        <a href="saldo.html" class="nav-item"><i class="fas fa-wallet"></i>Saldo</a>
+    </div>
+
+    <script src="script.js"></script>
+    <script>renderNasabah();</script>
+</body>
+</html>

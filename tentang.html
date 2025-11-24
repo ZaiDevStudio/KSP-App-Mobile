@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Aplikasi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i></a>
+        <h2>Tentang Developer</h2>
+    </header>
+
+    <div style="padding: 30px; text-align: center;">
+        <div style="background: white; padding: 30px; border-radius: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+            <img src="https://ui-avatars.com/api/?name=Yeriyuma+Zai&background=0D8ABC&color=fff&size=128" alt="Dev" style="border-radius: 50%; margin-bottom: 15px;">
+            <h2 style="color: var(--primary);">Yeriyuma Zai, AMd.Kom</h2>
+            <p style="color: #777;">Developer Aplikasi KSP</p>
+            
+            <div style="margin-top: 20px;">
+                <a href="https://wa.me/6282363042719" class="btn btn-wa" style="font-size: 1rem; padding: 10px 20px;">
+                    <i class="fab fa-whatsapp"></i> Hubungi Saya
+                </a>
+            </div>
+
+            <hr style="margin: 20px 0;">
+
+            <h4 style="margin-bottom: 10px;">Dukungan Pengguna</h4>
+            <div style="background: #f8f9fa; padding: 15px; border-radius: 10px; text-align: left;">
+                <p><strong>Bank:</strong> BRI</p>
+                <p><strong>Atas Nama:</strong> YERIYUMA ZAI</p>
+                <p><strong>No Rek:</strong> <span id="norek" style="font-family: monospace; font-size: 1.1rem;">188201001221501</span></p>
+                <button class="btn btn-primary" onclick="copyRek()" style="margin-top:10px; font-size:0.8rem;">Salin No. Rekening</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="bottom-nav">
+        <a href="index.html" class="nav-item"><i class="fas fa-home"></i>Home</a>
+    </div>
+
+    <script>
+        function copyRek() {
+            navigator.clipboard.writeText("188201001221501");
+            Swal.fire('Berhasil', 'Nomor rekening disalin!', 'success');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Pembayaran</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i></a>
+        <h2>Bayar Angsuran</h2>
+    </header>
+
+    <div class="form-container">
+        <div class="input-group">
+            <label>Cari Nasabah (Yang memiliki hutang)</label>
+            <select id="bayar-nasabah" style="font-size:1rem; padding:15px;">
+                <option value="">-- Pilih Nasabah --</option>
+            </select>
+        </div>
+
+        <div id="bayar-info" style="margin-bottom:15px; color:var(--primary);"></div>
+
+        <div class="input-group">
+            <label>Jumlah Bayar (Rp)</label>
+            <input type="number" id="jumlah_bayar">
+        </div>
+
+        <button class="btn btn-success" onclick="prosesBayar()">BAYAR SEKARANG</button>
+    </div>
+
+    <div class="bottom-nav">
+        <a href="index.html" class="nav-item"><i class="fas fa-home"></i>Home</a>
+        <a href="pinjaman.html" class="nav-item"><i class="fas fa-file-invoice"></i>Pinjaman</a>
+    </div>
+
+    <script src="script.js"></script>
+    <script>initPembayaran();</script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekapan Saldo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Override specific style for this page as requested (Blue theme look for cards) */
+        .card-saldo { background: linear-gradient(135deg, #0d6efd, #0a58ca); color: white; padding: 20px; border-radius: 15px; margin-bottom: 15px; box-shadow: 0 4px 10px rgba(13,110,253,0.3); }
+        .card-saldo h3 { font-size: 0.9rem; opacity: 0.8; color: white; }
+        .card-saldo h1 { font-size: 2rem; margin-top: 5px; }
+    </style>
+</head>
+<body>
+    <header style="background: #0d6efd;">
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i></a>
+        <h2>Rekap Keuangan</h2>
+    </header>
+
+    <div style="padding: 20px;">
+        <div class="card-saldo">
+            <h3><i class="fas fa-hand-holding-usd"></i> Total Piutang (Dipinjam)</h3>
+            <h1 id="total-piutang">Rp 0</h1>
+        </div>
+        
+        <div class="card-saldo" style="background: linear-gradient(135deg, #198754, #146c43);">
+            <h3><i class="fas fa-money-bill-wave"></i> Uang Masuk (Dibayar)</h3>
+            <h1 id="total-masuk">Rp 0</h1>
+        </div>
+
+        <div class="card-saldo" style="background: linear-gradient(135deg, #ffc107, #e0a800); color:#333;">
+            <h3 style="color:#333"><i class="fas fa-piggy-bank"></i> Total Tabungan Nasabah</h3>
+            <h1 id="total-tabungan">Rp 0</h1>
+        </div>
+    </div>
+
+    <div class="bottom-nav">
+        <a href="index.html" class="nav-item"><i class="fas fa-home"></i>Home</a>
+        <a href="nasabah.html" class="nav-item"><i class="fas fa-users"></i>Nasabah</a>
+    </div>
+
+    <script src="script.js"></script>
+    <script>renderSaldo();</script>
+</body>
+</html>

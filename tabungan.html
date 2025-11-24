@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabungan Nasabah</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.17.0/xlsx.full.min.js"></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i></a>
+        <h2>Tabungan Nasabah</h2>
+    </header>
+
+    <div style="padding:20px;">
+        <button class="btn btn-primary" onclick="exportExcel('tabel-tabungan', 'Tabungan.xlsx')"><i class="fas fa-file-excel"></i> Download Excel</button>
+        
+        <div class="table-container">
+            <table id="tabel-tabungan">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Nasabah</th>
+                        <th>Total Tabungan</th>
+                    </tr>
+                </thead>
+                <tbody id="tbody-tabungan"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="bottom-nav">
+        <a href="index.html" class="nav-item"><i class="fas fa-home"></i>Home</a>
+        <a href="saldo.html" class="nav-item"><i class="fas fa-wallet"></i>Saldo</a>
+    </div>
+
+    <script src="script.js"></script>
+    <script>renderTabungan();</script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambah Nasabah</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i></a>
+        <h2>Tambah Nasabah</h2>
+    </header>
+
+    <div class="form-container">
+        <form id="form-nasabah" onsubmit="event.preventDefault(); tambahNasabah();">
+            <div class="input-group">
+                <label>Nama Lengkap</label>
+                <input type="text" id="nama" placeholder="Nama Nasabah" required>
+            </div>
+            <div class="input-group">
+                <label>Jenis Usaha</label>
+                <input type="text" id="usaha" placeholder="Contoh: Dagang Bakso">
+            </div>
+            <div class="input-group">
+                <label>Alamat Rumah/Usaha</label>
+                <textarea id="alamat" rows="3" placeholder="Alamat lengkap"></textarea>
+            </div>
+            <div class="input-group">
+                <label>No HP / WA</label>
+                <input type="tel" id="hp" placeholder="08xxxxx" required>
+            </div>
+            <div class="input-group">
+                <label>Foto Nasabah (Opsional)</label>
+                <input type="file" id="foto" accept="image/*">
+            </div>
+            <button type="submit" class="btn btn-primary">Simpan Data</button>
+        </form>
+    </div>
+
+    <div class="bottom-nav">
+        <a href="index.html" class="nav-item"><i class="fas fa-home"></i>Home</a>
+        <a href="nasabah.html" class="nav-item"><i class="fas fa-users"></i>Nasabah</a>
+        <a href="pinjaman.html" class="nav-item"><i class="fas fa-file-invoice"></i>Pinjaman</a>
+        <a href="saldo.html" class="nav-item"><i class="fas fa-wallet"></i>Saldo</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

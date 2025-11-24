@@ -1,0 +1,20 @@
+{
+  "name": "Koperasi Simpan Pinjam",
+  "short_name": "KSP App",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f0fdf4",
+  "theme_color": "#0f5132",
+  "icons": [
+    {
+      "src": "KSP.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "KSP.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambah Pinjaman</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i></a>
+        <h2>Input Pinjaman</h2>
+    </header>
+
+    <div class="form-container">
+        <form onsubmit="event.preventDefault(); simpanPinjaman();">
+            <div class="input-group">
+                <label>Tanggal</label>
+                <input type="date" id="tanggal" required>
+            </div>
+            <div class="input-group">
+                <label>Pilih Nasabah</label>
+                <select id="nasabah-select" required><option value="">-- Pilih --</option></select>
+            </div>
+            <div class="input-group">
+                <label>Pinjaman Ke</label>
+                <input type="number" id="urutan_pinjaman" value="1">
+            </div>
+            <div class="input-group">
+                <label>Pinjaman Pokok (Rp)</label>
+                <input type="number" id="pokok" placeholder="0" required>
+            </div>
+            
+            <div style="display:grid; grid-template-columns: 1fr 1fr 1fr; gap:5px;">
+                <div class="input-group">
+                    <label>Jasa %</label>
+                    <input type="number" id="jasa_persen" value="20">
+                </div>
+                <div class="input-group">
+                    <label>Adm %</label>
+                    <input type="number" id="admin_persen" value="5">
+                </div>
+                <div class="input-group">
+                    <label>Tab %</label>
+                    <input type="number" id="tabungan_persen" value="0">
+                </div>
+            </div>
+
+            <div class="card" style="background:#f8f9fa; border-left:none;">
+                <div class="input-group">
+                    <label>Jasa (Nominal)</label>
+                    <input type="text" id="jasa_nominal" readonly>
+                </div>
+                 <div class="input-group">
+                    <label>Total Harus Dibayar</label>
+                    <input type="text" id="jumlah_dibayar" style="font-weight:bold; color:red;" readonly>
+                </div>
+             </div>
+
+            <div class="input-group">
+                <label>Periode Cicilan</label>
+                <select id="periode">
+                    <option value="Harian">Harian</option>
+                    <option value="Mingguan">Mingguan</option>
+                    <option value="Bulanan">Bulanan</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label>Jumlah Angsuran (Kali)</label>
+                <input type="number" id="jumlah_angsuran" value="10">
+            </div>
+            <div class="input-group">
+                <label>Nominal Cicilan</label>
+                <input type="text" id="nominal_cicilan" readonly style="background:#e9ecef;">
+            </div>
+
+            <hr>
+            <div class="input-group">
+                <label>Potongan Tabungan</label>
+                <input type="text" id="tabungan_nominal" readonly>
+            </div>
+            <div class="input-group">
+                <label>Potongan Admin</label>
+                <input type="text" id="admin_nominal" readonly>
+            </div>
+            <div class="input-group">
+                <label style="font-size:1.1rem;">Uang Diterima (Cair)</label>
+                <input type="text" id="uang_diterima" readonly style="background:#d1e7dd; font-weight:bold; font-size:1.2rem;">
+            </div>
+
+            <button type="submit" class="btn btn-primary">Proses Pinjaman</button>
+        </form>
+    </div>
+
+    <div class="bottom-nav">
+        <a href="index.html" class="nav-item"><i class="fas fa-home"></i>Home</a>
+        <a href="nasabah.html" class="nav-item"><i class="fas fa-users"></i>Nasabah</a>
+        <a href="pinjaman.html" class="nav-item"><i class="fas fa-file-invoice"></i>Pinjaman</a>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('tanggal').valueAsDate = new Date();
+        initTambahPinjaman();
+    </script>
+</body>
+</html>
